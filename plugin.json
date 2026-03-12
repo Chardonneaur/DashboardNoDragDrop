@@ -1,0 +1,18 @@
+{
+    "name": "DashboardNoDragDrop",
+    "description": "Disables drag and drop reordering for dashboard widgets.",
+    "version": "0.1.0",
+    "theme": false,
+    "require": {
+        "matomo": ">=5.0.0,<6.0.0"
+    },
+    "authors": [
+        {
+            "name": "Ronan Chardonneau",
+            "email": "contact@ronan-chardonneau.fr",
+            "homepage": "https://ronan-chardonneau.fr"
+        }
+    ],
+    "homepage": "https://ronan-chardonneau.fr",
+    "license": "GPL-3.0-or-later"
+}
